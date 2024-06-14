@@ -38,22 +38,26 @@ Use tools like auditd or selinux for enhanced logging and monitoring of user act
 ## System Administrator:
 
 Username: sys_admin
+
 Role: Handles system-level tasks such as updates, security patches, and managing user accounts.
 
 
 ## VM Manager:
 
 Username: vm_manager
+
 Role: Manages the lifecycle of VMs, including creation, deletion, and resource allocation.
 
 
 ## Kubernetes Operator:
 
 Username: kube_operator
+
 Role: Manages Kubernetes clusters, deploys applications, and handles cluster maintenance.
 
 
 ## Docker Service:
 
 Username: docker_service
+
 Role: Manages Docker containers, including running, stopping, and monitoring containerized applications.
